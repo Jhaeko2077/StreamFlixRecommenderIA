@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StreamFlix Recommender AI</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+    <div>
+        <p class="eyebrow">SENATI | Artificial Intelligence with Machine Learning in Java</p>
+        <h1>StreamFlix Recommender AI</h1>
+    </div>
+    <label class="user-picker">
+        Usuario
+        <select id="userSelect"></select>
+    </label>
+</header>
+
+<main class="layout">
+    <section class="profile-panel">
+        <h2>Perfil del usuario</h2>
+        <div id="profile" class="profile-grid"></div>
+    </section>
+
+    <section class="recommendations-panel">
+        <div class="section-title">
+            <h2>Top 10 recomendaciones</h2>
+            <span>Modelo hibrido: 45% colaborativo, 30% contenido, 15% arbol, 10% popularidad</span>
+        </div>
+        <div id="recommendations" class="recommendation-list"></div>
+    </section>
+
+    <section class="catalog-panel">
+        <h2>Catalogo StreamFlix</h2>
+        <div id="movieGrid" class="movie-grid"></div>
+    </section>
+
+    <section class="metrics-panel">
+        <div class="section-title">
+            <h2>Metricas comparativas</h2>
+            <span>Baseline popular vs recomendador propuesto</span>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>Metrica</th>
+                    <th>Baseline</th>
+                    <th>Propuesto</th>
+                    <th>Interpretacion</th>
+                </tr>
+                </thead>
+                <tbody id="metricsBody"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

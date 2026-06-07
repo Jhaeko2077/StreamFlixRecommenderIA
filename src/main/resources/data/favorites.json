@@ -1,0 +1,14 @@
+[
+  {"userId": 1, "movieId": 110},
+  {"userId": 1, "movieId": 101},
+  {"userId": 2, "movieId": 105},
+  {"userId": 2, "movieId": 113},
+  {"userId": 3, "movieId": 107},
+  {"userId": 3, "movieId": 114},
+  {"userId": 4, "movieId": 106},
+  {"userId": 4, "movieId": 114},
+  {"userId": 5, "movieId": 112},
+  {"userId": 5, "movieId": 109},
+  {"userId": 6, "movieId": 115},
+  {"userId": 6, "movieId": 118}
+]

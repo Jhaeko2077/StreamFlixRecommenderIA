@@ -1,0 +1,8 @@
+[
+  {"name": "Action", "subgenres": ["Spy", "Survival", "Superhero"]},
+  {"name": "Drama", "subgenres": ["Family", "Historical", "Social"]},
+  {"name": "Sci-Fi", "subgenres": ["Space", "Cyberpunk", "Time Travel"]},
+  {"name": "Comedy", "subgenres": ["Romantic", "Workplace", "Satire"]},
+  {"name": "Thriller", "subgenres": ["Mystery", "Crime", "Psychological"]},
+  {"name": "Documentary", "subgenres": ["Technology", "Nature", "Biography"]}
+]

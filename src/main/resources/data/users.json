@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Andrea Ramos", "age": 22, "country": "Peru", "plan": "Premium"},
+  {"id": 2, "name": "Luis Medina", "age": 29, "country": "Peru", "plan": "Standard"},
+  {"id": 3, "name": "Camila Torres", "age": 34, "country": "Chile", "plan": "Premium"},
+  {"id": 4, "name": "Diego Salazar", "age": 41, "country": "Colombia", "plan": "Standard"},
+  {"id": 5, "name": "Valeria Cruz", "age": 19, "country": "Peru", "plan": "Student"},
+  {"id": 6, "name": "Marco Flores", "age": 27, "country": "Mexico", "plan": "Premium"}
+]

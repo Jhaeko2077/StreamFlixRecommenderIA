@@ -1,0 +1,21 @@
+[
+  {"id": 1, "userId": 1, "movieId": 101, "watchedMinutes": 128, "completionPercentage": 0.96, "watchedAt": "2026-05-01T20:10:00"},
+  {"id": 2, "userId": 1, "movieId": 103, "watchedMinutes": 116, "completionPercentage": 0.91, "watchedAt": "2026-05-04T21:00:00"},
+  {"id": 3, "userId": 1, "movieId": 110, "watchedMinutes": 132, "completionPercentage": 0.98, "watchedAt": "2026-05-08T19:45:00"},
+  {"id": 4, "userId": 1, "movieId": 115, "watchedMinutes": 84, "completionPercentage": 0.86, "watchedAt": "2026-05-12T22:00:00"},
+  {"id": 5, "userId": 2, "movieId": 102, "watchedMinutes": 118, "completionPercentage": 0.97, "watchedAt": "2026-05-02T18:30:00"},
+  {"id": 6, "userId": 2, "movieId": 105, "watchedMinutes": 122, "completionPercentage": 0.99, "watchedAt": "2026-05-07T20:30:00"},
+  {"id": 7, "userId": 2, "movieId": 113, "watchedMinutes": 94, "completionPercentage": 0.93, "watchedAt": "2026-05-11T20:00:00"},
+  {"id": 8, "userId": 3, "movieId": 107, "watchedMinutes": 112, "completionPercentage": 0.94, "watchedAt": "2026-05-05T22:15:00"},
+  {"id": 9, "userId": 3, "movieId": 111, "watchedMinutes": 108, "completionPercentage": 0.89, "watchedAt": "2026-05-13T21:10:00"},
+  {"id": 10, "userId": 3, "movieId": 114, "watchedMinutes": 124, "completionPercentage": 0.96, "watchedAt": "2026-05-16T22:20:00"},
+  {"id": 11, "userId": 4, "movieId": 106, "watchedMinutes": 121, "completionPercentage": 0.95, "watchedAt": "2026-05-03T20:45:00"},
+  {"id": 12, "userId": 4, "movieId": 114, "watchedMinutes": 119, "completionPercentage": 0.93, "watchedAt": "2026-05-09T21:30:00"},
+  {"id": 13, "userId": 4, "movieId": 101, "watchedMinutes": 98, "completionPercentage": 0.75, "watchedAt": "2026-05-17T19:00:00"},
+  {"id": 14, "userId": 5, "movieId": 104, "watchedMinutes": 86, "completionPercentage": 0.88, "watchedAt": "2026-05-06T18:20:00"},
+  {"id": 15, "userId": 5, "movieId": 109, "watchedMinutes": 95, "completionPercentage": 0.92, "watchedAt": "2026-05-10T20:05:00"},
+  {"id": 16, "userId": 5, "movieId": 112, "watchedMinutes": 101, "completionPercentage": 0.94, "watchedAt": "2026-05-18T21:05:00"},
+  {"id": 17, "userId": 6, "movieId": 108, "watchedMinutes": 92, "completionPercentage": 0.90, "watchedAt": "2026-05-01T19:50:00"},
+  {"id": 18, "userId": 6, "movieId": 115, "watchedMinutes": 99, "completionPercentage": 0.95, "watchedAt": "2026-05-07T22:00:00"},
+  {"id": 19, "userId": 6, "movieId": 118, "watchedMinutes": 117, "completionPercentage": 0.91, "watchedAt": "2026-05-20T20:25:00"}
+]

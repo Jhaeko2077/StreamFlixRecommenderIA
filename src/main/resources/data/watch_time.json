@@ -1,0 +1,21 @@
+[
+  {"userId": 1, "movieId": 101, "minutes": 128},
+  {"userId": 1, "movieId": 103, "minutes": 116},
+  {"userId": 1, "movieId": 110, "minutes": 132},
+  {"userId": 1, "movieId": 115, "minutes": 84},
+  {"userId": 2, "movieId": 102, "minutes": 118},
+  {"userId": 2, "movieId": 105, "minutes": 122},
+  {"userId": 2, "movieId": 113, "minutes": 94},
+  {"userId": 3, "movieId": 107, "minutes": 112},
+  {"userId": 3, "movieId": 111, "minutes": 108},
+  {"userId": 3, "movieId": 114, "minutes": 124},
+  {"userId": 4, "movieId": 106, "minutes": 121},
+  {"userId": 4, "movieId": 114, "minutes": 119},
+  {"userId": 4, "movieId": 101, "minutes": 98},
+  {"userId": 5, "movieId": 104, "minutes": 86},
+  {"userId": 5, "movieId": 109, "minutes": 95},
+  {"userId": 5, "movieId": 112, "minutes": 101},
+  {"userId": 6, "movieId": 108, "minutes": 92},
+  {"userId": 6, "movieId": 115, "minutes": 99},
+  {"userId": 6, "movieId": 118, "minutes": 117}
+]
